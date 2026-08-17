@@ -1,0 +1,51 @@
+# ===== 环境变量（含真实 Key，禁止提交） =====
+.env
+.env.local
+.env.*.local
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== Node =====
+node_modules/
+dist/
+*.local
+
+# ===== 日志 / 缓存 / 临时 =====
+logs/
+*.log
+.playwright-cli/
+.pytest_cache/
+.mypy_cache/
+
+# ===== IDE =====
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# ===== 运行时数据（上传文档等）=====
+backend/data/uploads/
+
+# ===== 模型文件（体积大，GitHub 超限，禁止提交）=====
+embedding/*
+!embedding/.gitkeep
+*.bin
+*.safetensors
+
+# ===== 临时启动日志 =====
+_boot.err
+
+# ===== 测试产物 / 模型缓存 =====
+_msg*.txt
+test/bge-large-zh-v1.5/
+test/knowledge-docs/
+
+# ===== IDE 内部数据 / 个人文档（不随项目上传） =====
+.codebuddy/
+AI开发工程师笔试题.docx

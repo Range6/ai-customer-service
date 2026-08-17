@@ -1,0 +1,11 @@
+# 模型放置说明
+# 将 bge-large-zh-v1.5 模型放入 ./embedding/bge-large-zh-v1.5
+# 结构示例：
+#   embedding/
+#     bge-large-zh-v1.5/
+#       1_Pooling/
+#       config.json
+#       model.safetensors
+#       tokenizer.json
+#       ...
+# 模型文件体积大，不入库；docker-compose 中 TEI 容器会挂载此目录。
